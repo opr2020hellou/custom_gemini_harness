@@ -6,6 +6,7 @@
   "scripts": {
     "start1": "node --env-file-if-exists=.env index.js",
     "start2": "node --env-file-if-exists=.env index2.js",
+    "start3": "node --env-file-if-exists=.env index3.js",
     "debug": "node --inspect --env-file-if-exists=.env index.js"
   },
   "keywords": [],
