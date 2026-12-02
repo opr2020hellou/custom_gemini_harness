@@ -1,0 +1,18 @@
+{
+  "name": "in-engi",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start1": "node --env-file-if-exists=.env index.js",
+    "start2": "node --env-file-if-exists=.env index2.js",
+    "debug": "node --inspect --env-file-if-exists=.env index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@google/genai": "^3.3.0"
+  }
+}
