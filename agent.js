@@ -24,8 +24,7 @@ export const agent = {
         const toolsMeta = Object.values(toolsRegistry).map((tool) => tool.meta)
 
         const history = await memoryRepository.get()
-        // Буфер текущего хода: попадает на диск целиком только после успешного завершения
-        //const turnMessages = [prompt]
+// Буфер текущего хода: попадает на диск целиком только после успешного завершения
         const turnMessages = [{ role: 'user', content: prompt }]
         const toolFailures = new Map()
 
